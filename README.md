@@ -200,3 +200,6 @@ CBT, with its structured therapy protocols, is the clinical model best suited to
 - [JMIR Mental Health - Digital Therapeutic Alliance & CBT Studies](https://mental.jmir.org/)
 - [Cuma Karadash GitHub Profile](https://github.com/cumakaradash)
 
+## License
+
+[MIT](LICENSE)
